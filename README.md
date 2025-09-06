@@ -3,10 +3,11 @@
 ## Overview
 A simple Spring Boot REST API that returns a random inspirational quote. 
 Each client IP is limited to 5 requests per minute. Exceeding the limit returns HTTP 429 with a message indicating when to retry.
+Project github link: https://github.com/SrivardhanR/RandomQuoteGenerator
 
 ## Setup Instructions
 1.Clone the repository or Download the zip file and Extract in a Folder
-  git clone https://github.com/SrivardhanR/RandomQuoteGenerator
+  git clone https://github.com/SrivardhanR/RandomQuoteGenerator.git
 
 2.Open in IDE , Build and Run(used IntelliJ IDEA Community Edition to build the project)
 
